@@ -42,8 +42,6 @@ Decoded command:
 Write-Output "SOC lab test - harmless"; Get-Date
 ```
 
-Screenshots: `06-powershell-sysmon`, `07-powershell-alert`
-
 ## Investigation steps
 
 1. Reviewed alert 92057 and extracted the command line.

@@ -35,8 +35,6 @@ All times are Gulf Standard Time (UTC+4).
 | Account state | Disabled, password not required |
 | Logon ID | 0x151329 |
 
-Screenshots: `08-new-user-windows`, `09-new-user-alert`
-
 ## Investigation steps
 
 1. Reviewed alerts 60109 and 60154, which were raised within the same second.

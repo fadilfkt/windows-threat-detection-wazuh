@@ -36,8 +36,6 @@ All times are Gulf Standard Time (UTC+4).
 | Source IP | 127.0.0.1 | The attempts came from the endpoint itself |
 | Interval | About 4 seconds | Regular timing suggests automation |
 
-Screenshots: `04-failed-logins-windows`, `05-bruteforce-alert`
-
 ## Investigation steps
 
 1. Reviewed alert 60204 and noted the user, source IP and time.

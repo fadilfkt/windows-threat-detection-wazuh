@@ -116,7 +116,6 @@ Add [these settings](config/agent-ossec-additions.xml) to the agent's `ossec.con
 
 - [Detection scenarios and commands](docs/detection-scenarios.md)
 - [MITRE ATT&CK mapping](docs/mitre-attack-mapping.md)
-- [Screenshots](screenshots)
 
 ### Incident reports
 
